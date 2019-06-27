@@ -1,1 +1,1 @@
-# 👌 Good to Know Wiki
+# 🧠 Good to Know Wiki
